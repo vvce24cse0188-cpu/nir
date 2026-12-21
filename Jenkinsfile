@@ -1,4 +1,3 @@
-```groovy
 pipeline {
     agent any
 
@@ -37,10 +36,8 @@ pipeline {
         success {
             echo "Pipeline succeeded! Image ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} pushed successfully."
         }
-
         failure {
             echo "Pipeline failed. Check the console output."
         }
     }
 }
-```
